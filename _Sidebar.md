@@ -2,9 +2,9 @@
 
 ![Zahidul jpg](https://github.com/zahidulislammahim/Project-1/assets/92626624/a322701b-bfc8-43ad-a315-ed9ec90526a4)
 
-**জাহিদুল ইসলাম মাহিম**
+# Computer Engineer
 
-**Computer Engineer**
+**জাহিদুল ইসলাম মাহিম**
 
 **Birth_date= 28/11/2003**
 
