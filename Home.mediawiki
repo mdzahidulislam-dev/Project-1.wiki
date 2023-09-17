@@ -1,17 +1,5 @@
 =='''Zahidul Islam Mahim'''==
 
-{{Infobox person
-| name               = Zahidul Islam Mahim
-| native_name        = জাহিদুল ইসলাম মাহিম
-| native_name_lang   = bn
-| image              = ![Zahidul jpg](https://github.com/zahidulislammahim/Project-1/assets/92626624/8fa9a0a8-ffd7-4d40-bebe-8408ebc3807c)
-| caption            = Computer Engineer 
-| birth_date         = 28/11/2003
-| birth_place        = Noakhali
-| occupation         = [[Engineer]]
-| parents            = Abul Kalam Azad, Jhorna Begum
-}}
-
 
 Zahidul Islam Mahim (Bengali: জাহিদুল ইসলাম মাহিম) is a Computer Engineering student and digital creator known for his passion for technology and innovation. Born on November 28, 2023, in Noakhali, Bangladesh, he has dedicated himself to the fields of computer engineering, web development, and fiber optics technology.
 
