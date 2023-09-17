@@ -4,7 +4,7 @@
 | name               = Zahidul Islam Mahim
 | native_name        = জাহিদুল ইসলাম মাহিম
 | native_name_lang   = bn
-| image              = ![Zahidul jpg](https://github.com/zahidulislammahim/Project-1/assets/92626624/df53a347-6170-41ff-9d2b-ddf60dd087df)
+| image              = ![Zahidul jpg](https://github.com/zahidulislammahim/Project-1/assets/92626624/8fa9a0a8-ffd7-4d40-bebe-8408ebc3807c)
 | caption            = Computer Engineer 
 | birth_date         = 28/11/2003
 | birth_place        = Noakhali
@@ -37,7 +37,7 @@ In addition to his professional pursuits, Zahidul remains a passionate explorer 
 
 ==External Links==
 
-* {{Facebook|Zahidulislammahim26}}{{Facebook|Zahidulislammahim26}}[{{Facebook|Zahidulislammahim26}}]
+* {{Facebook|Zahidulislammahim26}}[[https://www.facebook.com/zahidulislammahim26|Facebook]]
 * {{Facebook|Zahidulislammahim2626}}
 * {{Instagram|Zahidul_Islam_Mahim_26}}
 * {{Twitter|zahidulislam_26}}
