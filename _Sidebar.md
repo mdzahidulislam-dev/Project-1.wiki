@@ -6,10 +6,10 @@
 
 **জাহিদুল ইসলাম মাহিম**
 
-**Birth_date: 28/11/2003**
+**Birth_date : 28/11/2003**
 
-**Birth_place: Noakhali**
+**Birth_place : Noakhali**
 
-**Occupation: Engineer**
+**Occupation : Engineer**
 
-**Parent's: Abul Kalam Azad, Jhorna Begum**
+**Parent's : Abul Kalam Azad, Jhorna Begum**
